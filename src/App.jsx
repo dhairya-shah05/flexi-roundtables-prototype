@@ -39,7 +39,7 @@ export default function App() {
       <div className="fl"><a href="#community">Community</a><a href="#client-stories">Client Stories</a><a href="#news">News</a><a href="#notes">Prototype notes</a><a href={F} target="_blank" rel="noopener">Partner With Us</a></div>
       <p className="mono mu" style={{ marginTop: 24 }}>© 2026 Flexi Roundtables · Prototype, sample content</p>
     </div></footer>
-    
+
     <div id="toast" role="status" className={msg ? "on" : ""}>{msg}</div>
   </Ctx.Provider>;
 }
